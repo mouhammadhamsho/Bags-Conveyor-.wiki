@@ -1,19 +1,19 @@
-System Requirement -------->   Acceptance Testing
-System Design      -------->   System Testing
-Architecture Design-------->   Integration Testing
-Module Design      -------->   Unit Testing
-Coding
+# System Requirement -------->   Acceptance Testing
+# System Design      -------->   System Testing
+# Architecture Design-------->   Integration Testing
+# Module Design      -------->   Unit Testing
+# Coding
 
 
 ---------------------
-Purpose:
+## Purpose:
 -----------------
-The purpose of this system is to install a conveying system in the airpot. These conveyor systems are to move different
-types of luggages to the awaiting passengers.
-The system should consist of 3 conveyors as follows:
-Conveyor 1 : is the first linking conveyor between the baggage loaderr personel 
-Conveyor 2 : is a buffer conveyor 
-Conveyor 3 : is the main conveyor
+### ### The purpose of this system is to install a conveying system in the airpot. These conveyor systems are to move different
+### ### types of luggages to the awaiting passengers.
+### ### The system should consist of 3 conveyors as follows:
+### ### Conveyor 1 : is the first linking conveyor between the baggage loaderr personel 
+### ### Conveyor 2 : is a buffer conveyor 
+### ### Conveyor 3 : is the main conveyor
 ----------------------------------
 Functionality:
 ----------------------
